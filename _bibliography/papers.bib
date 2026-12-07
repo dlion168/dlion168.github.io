@@ -746,15 +746,16 @@
   abstract    = {While existing audio watermarking techniques have achieved strong robustness against traditional digital signal processing (DSP) attacks, they remain vulnerable to neural compression. This occurs because modern neural audio codecs act as noise filters and discard the imperceptible waveform variations used in prior watermarking methods. To address this limitation, we propose Latent-Mark, the first zero-bit audio watermarking framework designed to survive neural codec compression. Our key insight is that robustness to the encode-decode process requires embedding the watermark within the codec's invariant latent space. We achieve this by optimizing the audio waveform to induce a detectable directional shift in its encoded latent representation, while constraining perturbations to align with the natural audio manifold to ensure imperceptibility. To prevent overfitting to a single codec's quantization rules, we introduce Cross-Codec Optimization, jointly optimizing the waveform across multiple surrogate codecs to target shared latent invariants. Extensive evaluations demonstrate robust zero-shot transferability to unseen neural codecs, achieving competitive resilience against traditional DSP attacks while preserving perceptual imperceptibility. We hope our work will inspire future research into universal watermarking frameworks capable of maintaining integrity across increasingly complex and diverse generative distortions.}
 }
 
-@article{lin2026findings,
-  abbr        = {arXiv},
+@inproceedings{lin2026findings,
+  abbr        = {AAAI},
   bibtex_show = {true},
   title       = {Findings of the First Teaching Monster Challenge: A Benchmark of Pedagogical Content Knowledge in AI Agents},
   author      = {Yi-Cheng Lin and Yu-Kai Guo and Szu-Chi Chen and Bo-Han Feng and Yun-Man Hsu and Hsiang Hsieh and Yu-Jung Lin and Yue-Ling Wu and Jia-Kai Dong and Cheng An Yu and Yu-Han Huang and Lok-Lam Ieong and Kuan-Yu Chen and Ming-Douo Tchouang and Shao-Hua Sun and Che Lin and Jian-Jiun Ding and Hung-yi Lee},
-  journal     = {arXiv preprint arXiv:2608.08852},
-  year        = {2026},
+  booktitle   = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27), AI for Social Science Special Track},
+  year        = {2027},
   arxiv       = {2608.08852},
   website     = {https://teaching.monster/},
+  selected    = {true},
   abstract    = {AI agents can now solve problems, answer like subject experts, and generate long-form multimodal content. However, whether they can adapt a lesson to fit a specified learner, which education calls Pedagogical Content Knowledge (PCK), has not been benchmarked. To measure it, we introduce the Teaching Monster Challenge, the first instructional video generation benchmark to treat the learner persona as an explicit evaluation criterion. Each system is given a topic and a learner persona and must generate a complete instructional video. Every video is screened by an LLM-judge, ranked by crowd pairwise voting, and finalized by an expert panel. The first edition shows that today's systems handle the content well but are far weaker at presenting it and adapting it to the learner. The same process exposes a limit of automatic judging. The LLM-judge separates a clear low-performing tail but ranks the strongest systems poorly. The strongest systems receive nearly identical scores from the judge, so its ranking of them does not match human preference. Progress therefore requires not only better teaching systems but also better automatic judges, and we release the benchmark, rubric, and human judgments as a testbed for both.}
 }
 

@@ -38,6 +38,9 @@
 "APSIPA":
   url: http://www.apsipa.org/
   color: "#3b5bdb"
+"AAAI":
+  url: https://aaai.org/conference/aaai/
+  color: "#1864ab"
 "arXiv":
   url: https://arxiv.org/
   color: "#5f666e"
