@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[Findings of the First Teaching Monster Challenge](/bibliography/lin2026findings/) accepted to **AAAI 2027** (AI for Social Science Special Track).
+[Findings of the First Teaching Monster Challenge](/bibliography/lin2026findings/) accepted to **AAAI 2027** (AI for Social Impact Special Track).
